@@ -17,9 +17,6 @@ For contributors and developers, this guide covers:
 - Coding standards
 - Contribution guidelines
 
-### 4. [Roadmap](TBD)
-An overview of planned features and future enhancements. (TBD)
-
 ## Quick Links
 - [[GitHub Repository](https://github.com/PhantomDraven/middleware-go)](https://github.com/PhantomDraven/middleware-go)
 - [[GitHub Issues](https://github.com/PhantomDraven/middleware-go/issues)](https://github.com/PhantomDraven/middleware-go/issues)
