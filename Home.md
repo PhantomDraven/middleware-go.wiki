@@ -4,7 +4,7 @@ This wiki serves as the central hub for all documentation related to Middleware-
 
 ## Sections
 
-### 1. [[User Guide](https://github.com/PhantomDraven/middleware-go/wiki/User-Guide)]
+### 1. [User Guide](https://github.com/PhantomDraven/middleware-go/wiki/User-Guide)
 A comprehensive guide to using Middleware-Go, including:
 - Configuring API endpoints
 - Managing alerts
