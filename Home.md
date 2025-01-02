@@ -11,7 +11,7 @@ A comprehensive guide to using Middleware-Go, including:
 - Using the credit system
 - Advanced features
 
-### 2. [[Developer Guide](TBD)](developer_guide.md)
+### 2. [Developer Guide](https://github.com/PhantomDraven/middleware-go/wiki/Developer-Guide)
 For contributors and developers, this guide covers:
 - Setting up the development environment
 - Coding standards
