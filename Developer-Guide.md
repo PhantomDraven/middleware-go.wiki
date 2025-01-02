@@ -7,7 +7,6 @@ Welcome to the Middleware-Go Developer Guide. This document provides developers 
 1. [Setting Up the Development Environment](#setting-up-the-development-environment)
 2. [Project Structure](#project-structure)
 3. [Coding Standards](#coding-standards)
-4. [Adding New Features](#adding-new-features)
 5. [Testing](#testing)
 6. [Submitting Contributions](#submitting-contributions)
 
@@ -78,22 +77,6 @@ The repository follows a clean and modular structure:
 
 ### Dependencies
 - Use `go mod` to manage dependencies.
-
----
-
-## Adding New Features
-
-1. Create a new branch for your feature:
-   ```bash
-   git checkout -b feature/your-feature-name
-   ```
-2. Add your feature code in the relevant module or package.
-3. Update tests or add new ones for your feature.
-4. Document the feature in the relevant section of the `docs` folder.
-5. Commit your changes with a meaningful message:
-   ```bash
-   git commit -m "Add [your feature name]"
-   ```
 
 ---
 
