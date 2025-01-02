@@ -17,14 +17,8 @@ For contributors and developers, this guide covers:
 - Coding standards
 - Contribution guidelines
 
-### 3. [[Contributor Guide](TBD)](contributor_guide.md)
-Want to contribute? This section includes:
-- How to fork and clone the repository
-- Submitting pull requests
-- Reporting issues
-
-### 4. [[Roadmap](TBD)](roadmap.md)
-An overview of planned features and future enhancements.
+### 4. [Roadmap](TBD)
+An overview of planned features and future enhancements. (TBD)
 
 ## Quick Links
 - [[GitHub Repository](https://github.com/PhantomDraven/middleware-go)](https://github.com/PhantomDraven/middleware-go)
