@@ -4,12 +4,13 @@ Welcome to the Middleware-Go Developer Guide. This document provides developers 
 
 ## Table of Contents
 
-1. [[Setting Up the Development Environment](#setting-up-the-development-environment)]
-2. [[Project Structure](#project-structure)]
-3. [[Coding Standards](#coding-standards)]
-4. [[Adding New Features](#adding-new-features)]
-5. [[Testing](#testing)]
-6. [[Submitting Contributions](#submitting-contributions)]
+1. [Setting Up the Development Environment](#setting-up-the-development-environment)
+2. [Project Structure](#project-structure)
+3. [Coding Standards](#coding-standards)
+4. [Adding New Features](#adding-new-features)
+5. [Testing](#testing)
+6. [Submitting Contributions](#submitting-contributions)
+
 ---
 
 ## Setting Up the Development Environment
