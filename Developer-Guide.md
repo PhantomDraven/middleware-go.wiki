@@ -50,14 +50,16 @@ Follow these steps to set up your local development environment:
 The repository follows a clean and modular structure:
 
 ```
-/cmd               # Entry points for the application (e.g., server, migrations)
-/pkg               # Shared libraries and reusable code
-/internal          # Private application code (business logic)
-/configs           # Configuration files (YAML, JSON, etc.)
-/docker            # Docker configurations
-/api               # API specifications (OpenAPI/Swagger)
-/docs              # Documentation
-/migrations        # Database migration scripts
+project-root/
+│
+├── api/
+│   ├── cmd/         # Entry points for the application (e.g., server, migrations)
+│   ├── pkg/         # Shared libraries and reusable code
+│   ├── internal/    # Internal project code (non-exportable)
+│   └── migrations/  # Database migration scripts
+├── configs/         # Configuration files (YAML, JSON, etc.)
+├── docker/          # Docker configurations
+└── docs/            # Documentation
 ``` 
 
 ---
