@@ -53,13 +53,16 @@ The repository follows a clean and modular structure:
 project-root/
 │
 ├── api/
-│   ├── cmd/         # Entry points for the application (e.g., server, migrations)
-│   ├── pkg/         # Shared libraries and reusable code
-│   ├── internal/    # Internal project code (non-exportable)
-│   └── migrations/  # Database migration scripts
-├── configs/         # Configuration files (YAML, JSON, etc.)
-├── docker/          # Docker configurations
-└── docs/            # Documentation
+│   ├── cmd/            # Entry points for the application (e.g., server, migrations)
+│   ├── pkg/            # Shared libraries and reusable code
+│   ├── internal/       # Internal project code (non-exportable)
+│   └── Dockerfile      # Dockerfile for firebase emulator
+├── firebase/
+│   ├── .firebaserc     # Default naming of project for firebase emulator
+│   ├── Dockerfile      # Dockerfile for firebase emulator
+│   └── firebase.json   # Configuration file for firebase
+├── configs/            # Configuration files (YAML, JSON, etc.)
+└── docker-compose.yml  # Docker compose for the local environment
 ``` 
 
 ---
