@@ -18,8 +18,8 @@ Follow these steps to set up your local development environment:
 
 ### Prerequisites
 - [[Docker](https://www.docker.com/)](https://www.docker.com/) installed on your machine.
+- [[Docker Compose](https://docs.docker.com/compose/)] installed on your machine.
 - [[Go](https://golang.org/dl/)](https://golang.org/dl/) version 1.19 or later.
-- A PostgreSQL database for local development.
 
 ### Installation
 1. Clone the repository:
